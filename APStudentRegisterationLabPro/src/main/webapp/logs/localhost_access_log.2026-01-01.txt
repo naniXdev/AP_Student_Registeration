@@ -1,0 +1,8 @@
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:07:10:01 +0300] "GET /APStudentRegisterationLabPro HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:07:10:01 +0300] "GET /APStudentRegisterationLabPro/ HTTP/1.1" 200 992
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:07:10:22 +0300] "POST /APStudentRegisterationLabPro/register HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:07:10:24 +0300] "GET /APStudentRegisterationLabPro/show_all HTTP/1.1" 200 330
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:07:17:52 +0300] "GET /APStudentRegisterationLabPro HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:07:17:52 +0300] "GET /APStudentRegisterationLabPro/ HTTP/1.1" 200 1341
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:07:18:03 +0300] "POST /APStudentRegisterationLabPro/register HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:07:18:05 +0300] "GET /APStudentRegisterationLabPro/show_all HTTP/1.1" 200 457

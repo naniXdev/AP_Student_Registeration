@@ -1,0 +1,5 @@
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:06:56:43 +0300] "GET /APStudentRegisterationLabPro HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:06:56:43 +0300] "GET /APStudentRegisterationLabPro/ HTTP/1.1" 200 1007
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:06:56:44 +0300] "GET /favicon.ico HTTP/1.1" 404 683
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:06:57:32 +0300] "POST /APStudentRegisterationLabPro/register HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [01/Jan/2026:06:57:34 +0300] "GET /APStudentRegisterationLabPro/show_all HTTP/1.1" 200 666
